@@ -52,7 +52,7 @@ Leave of absence for mandatory military service, Republic of Korea Air Force (20
 
 **WAVLab, Carnegie Mellon University**  
 _Visiting Collaborator (Advisor: Prof. Shinji Watanabe)_  
-2025.10 – Present  
+2025.10 – 2026.11  
 - Conducting research on vision-speech-language omni-modal models for unified multimodal understanding and generation  
 - Developing alignment-preserving training methods to extend large vision-language models with discrete speech tokenizers for ITS2ITS omni-modal understanding and generation across image, text, and speech  
 
