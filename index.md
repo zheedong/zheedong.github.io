@@ -24,20 +24,25 @@ GPA: 4.5 / 4.5
 
 **BS in Computer Science and Engineering, Korea University**  
 _2019.03 – 2025.02_  
-GPA: 4.11 / 4.5  
+GPA: 4.13 / 4.5  
 Leave of absence for mandatory military service, Republic of Korea Air Force (2021.01 – 2023.01)  
 
 ---
 
 ## 📄 Publications
 
+- **[SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](https://arxiv.org/abs/2612.02025)**  
+  *__Donghwan Chi__, Yongjin Kim, Erdembileg Davaasuren, Hyomin Kim, Seohwan Yun, Yoonjin Oh, Min-Jun Kim, Yu-Jung Heo, Wonjun Oh, Sungwoong Kim*  
+  _arXiv preprint, 2026_  
+  Proposed a Mixture-of-Bridges architecture with cross-modal self-distillation to extend Omni MLLMs to data-scarce modality combinations such as speech-to-image without catastrophic forgetting.
+
 - **[Slot-MLLM: Object-Centric Visual Tokenization for Multimodal LLM](https://arxiv.org/abs/2505.17726)**  
-  *Donghwan Chi\*, Hyomin Kim, Yoonjin Oh, Yongjin Kim, Donghoon Lee, Daejin Jo, Jongmin Kim, Junyeob Baek, Sungjin Ahn, Sungwoong Kim*  
+  *__Donghwan Chi__, Hyomin Kim, Yoonjin Oh, Yongjin Kim, Donghoon Lee, Daejin Jo, Jongmin Kim, Junyeob Baek, Sungjin Ahn, Sungwoong Kim*  
   _Submitted to IEEE Transactions on Multimedia_  
   Introduced Slot Q-Former to enhance multimodal LLMs in object-centric visual understanding, generation, and editing tasks.
 
 - **[Object-centric Self-improving Preference Optimization for Text-to-Image Generation](https://arxiv.org/abs/2506.02015)**  
-  *Yoonjin Oh, Yongjin Kim, Hyomin Kim, Donghwan Chi, Sungwoong Kim*  
+  *Yoonjin Oh, Yongjin Kim, Hyomin Kim, __Donghwan Chi__, Sungwoong Kim*  
   _Accepted to CVPR 2026_  
   Proposed the OSPO framework to mitigate object-level hallucinations in text-to-image generation models.
 
