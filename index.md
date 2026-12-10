@@ -7,6 +7,7 @@ layout: default
 
 - [Curriculum Vitae (PDF)](/assets/documents/Donghwan_Chi_Resume.pdf)
 - [Research Statement (PDF)](/assets/documents/Donghwan_Chi_Research_Statement.pdf)
+- [Personal History Statement (PDF)](/assets/documents/Donghwan_Chi_Personal_History.pdf)
 
 ---
 
