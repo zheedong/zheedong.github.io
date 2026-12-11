@@ -38,9 +38,10 @@ Leave of absence for mandatory military service, Republic of Korea Air Force (20
   _Submitted to CVPR 2027_  
   Proposed a Mixture-of-Bridges architecture with cross-modal self-distillation to extend Omni MLLMs to data-scarce modality combinations such as speech-to-image without catastrophic forgetting.
 
-- **ShotFix: Agentic Tree Search for Multi-Shot Video Generation**  
+- **[ShotFix: Agentic Tree Search for Multi-Shot Video Generation](https://arxiv.org/abs/2612.16083)**  
   *Hyomin Kim, Seohwan Yun, Ye Rin Kim, __Donghwan Chi__, Yongjin Kim, Doyup Lee, Sungwoong Kim*  
   _Submitted to CVPR 2027_  
+  Proposed a training-free multi-agent framework that corrects each shot of a multi-shot video through a tree search over corrections, improving script following and cross-shot consistency.
 
 - **[Slot-MLLM: Object-Centric Visual Tokenization for Multimodal LLM](https://arxiv.org/abs/2505.17726)**  
   *__Donghwan Chi__, Hyomin Kim, Yoonjin Oh, Yongjin Kim, Donghoon Lee, Daejin Jo, Jongmin Kim, Junyeob Baek, Sungjin Ahn, Sungwoong Kim*  
