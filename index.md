@@ -35,12 +35,12 @@ Leave of absence for mandatory military service, Republic of Korea Air Force (20
 
 - **[SIMB: Self-Improving Cross-Modal Distillation via a Mixture of Bridges without Forgetting](https://arxiv.org/abs/2612.02025)**  
   *__Donghwan Chi__, Yongjin Kim, Erdembileg Davaasuren, Hyomin Kim, Seohwan Yun, Yoonjin Oh, Min-Jun Kim, Yu-Jung Heo, Wonjun Oh, Sungwoong Kim*  
-  _Submitted to CVPR 2027_  
+  _arXiv preprint, 2026_  
   Proposed a Mixture-of-Bridges architecture with cross-modal self-distillation to extend Omni MLLMs to data-scarce modality combinations such as speech-to-image without catastrophic forgetting.
 
 - **[ShotFix: Agentic Tree Search for Multi-Shot Video Generation](https://arxiv.org/abs/2612.16083)**  
   *Hyomin Kim, Seohwan Yun, Ye Rin Kim, __Donghwan Chi__, Yongjin Kim, Doyup Lee, Sungwoong Kim*  
-  _Submitted to CVPR 2027_  
+  _arXiv preprint, 2026_  
   Proposed a training-free multi-agent framework that corrects each shot of a multi-shot video through a tree search over corrections, improving script following and cross-shot consistency.
 
 - **[Slot-MLLM: Object-Centric Visual Tokenization for Multimodal LLM](https://arxiv.org/abs/2505.17726)**  
@@ -62,7 +62,7 @@ _Visiting Collaborator (Advisor: Prof. Shinji Watanabe)_
 2025.10 – 2026.11  
 - Conducted research on vision-speech-language omni-modal models for unified multimodal understanding and generation  
 - Developed alignment-preserving training methods to extend large vision-language models with discrete speech tokenizers for ITS2ITS omni-modal understanding and generation across image, text, and speech  
-- Collaborated on the SIMB paper (first author; submitted to CVPR 2027)  
+- Collaborated on the SIMB paper (first author)  
 
 **AGI Lab, Korea University**  
 _Founding Member & Graduate Researcher (Advisor: Prof. Sungwoong Kim and Prof. Sungbin Lim)_  
